@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Website Desa Somopuro</title>
+
+<link rel="stylesheet" href="style.css">
+ 
+<!-- ICON -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+<div class="logo">
+    <i class="fa-solid fa-building"></i>
+    Desa Somopuro
+    </div>
+
+<div class="menu">
+
+<!-- PERBAIKAN HOME -->
+<a href="#home">
+<i class="fa-solid fa-house"></i>
+Home 
+</a>
+
+<a href="#profil">
+<i class="fa-solid fa-user"></i>
+Profil
+</a>
+
+<a href="#dokumentasi">
+<i class="fa-solid fa-image"></i>
+Galeri
+</a>
+
+<a href="#berita">
+<i class="fa-solid fa-newspaper"></i>
+Berita Desa
+</a>
+
+<a href="#unduhan">
+<i class="fa-solid fa-download"></i>
+Unduhan
+</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+<!-- TAMBAHKAN id="home" -->
+<section id="home" class="hero">
+
+<!-- PERBAIKAN PATH GAMBAR -->
+<img src="aset/gambar/banner.jpg" alt="Banner Desa">
+
+<div class="hero-text">
+<h1>Desa Somopuro</h1>
+
+<p>
+Selamat Datang di Website Resmi Desa Somopuro, Kecamatan Jogonalan, Kabupaten Klaten
+</p>
+
+<!-- PERBAIKAN PATH SURAT -->
+<a href="aset/surat/surat.pdf" download class="btn">
+<i class="fa-solid fa-download"></i>
+Download Surat
+</a>
+
+</div>
+</section>
+
+<!-- FITUR -->
+<section class="fitur">
+
+<div class="box">
+<i class="fa-solid fa-user"></i>
+<h3>Profil Desa</h3>
+<p>Informasi lengkap tentang Desa Somopuro.</p>
+<button onclick="profilDesa()">Lihat Profil</button>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-newspaper"></i>
+<h3>Berita Desa</h3>
+<p>Berita dan kegiatan terbaru desa.</p>
+<button onclick="beritaDesa()">Baca Berita</button>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-chart-column"></i>
+<h3>Data Desa</h3>
+<p>Data penduduk desa.</p>
+<button onclick="dataDesa()">Lihat Data</button>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-seedling"></i>
+<h3>Potensi Desa</h3>
+<p>Potensi desa.</p>
+<button onclick="potensiDesa()">Lihat Potensi</button>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-map-location-dot"></i>
+<h3>Peta Desa</h3>
+<p>Lokasi Desa Somopuro Jogonalan Klaten.</p>
+<button onclick="petaDesa()">Lihat Peta</button>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-image"></i>
+<h3>Galeri Desa</h3>
+<p>Dokumentasi Desa.</p>
+<button onclick="petaDesa()">Lihat Dokumentasi</button>
+</div>
+
+</section>
+
+<!-- PROFIL -->
+<section id="profil" class="section">
+<h2>Profil Desa</h2>
+
+<p>
+Desa Somopuro merupakan desa di Kecamatan Jogonalan,
+Kabupaten Klaten yang memiliki potensi pertanian,
+UMKM, perdagangan, serta masyarakat yang menjunjung
+tinggi gotong royong.
+</p>
+</section>
+
+<!-- BERITA -->
+<section id="berita" class="section berita">
+
+<h2>Berita Desa</h2>
+
+<div class="berita-container">
+
+<!-- BERITA 1 -->
+<a href="https://klatenkab.go.id/"
+target="_blank"
+class="berita-link">
+
+<div class="berita-card">
+
+<img src="aset/gambar/berita1.jpg" alt="Berita Desa">
+
+<h3>Kegiatan Kerja Bakti Desa</h3>
+
+<p>
+Warga Desa Somopuro melaksanakan kerja bakti
+untuk menjaga kebersihan lingkungan desa.
+</p>
+
+<span>Baca Selengkapnya →</span>
+
+</div>
+</a>
+
+<!-- BERITA 2 -->
+<a href="https://www.kompas.com/tag/desa"
+target="_blank"
+class="berita-link">
+
+<div class="berita-card">
+
+<img src="aset/gambar/berita2.jpg" alt="Berita Desa">
+
+<h3>Pelatihan UMKM Desa</h3>
+
+<p>
+Pelatihan pengembangan UMKM untuk meningkatkan
+ekonomi masyarakat desa.
+</p>
+
+<span>Baca Selengkapnya →</span>
+
+</div>
+</a>
+
+<!-- BERITA 3 -->
+<a href="https://www.detik.com/tag/desa"
+target="_blank"
+class="berita-link">
+
+<div class="berita-card">
+
+<img src="aset/gambar/berita3.jpg" alt="Berita Desa">
+
+<h3>Pembangunan Infrastruktur Desa</h3>
+
+<p>
+Pembangunan jalan dan fasilitas umum
+untuk meningkatkan kenyamanan masyarakat.
+</p>
+
+<span>Baca Selengkapnya →</span>
+
+</div>
+</a>
+
+</div>
+
+</section>
+
+<!-- UNDUHAN -->
+<section id="unduhan" class="section">
+
+<h2>Unduhan</h2>
+
+<div class="unduhan-container">
+
+<div class="unduhan-card">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+<h3>Surat Pengantar</h3>
+
+<p>Download formulir surat pengantar desa.</p>
+
+<a href="aset/surat/surat.pdf" download>
+Download
+</a>
+
+</div>
+
+<div class="unduhan-card">
+
+<i class="fa-solid fa-file-word"></i>
+
+<h3>Formulir Penduduk</h3>
+
+<p>Download formulir data penduduk.</p>
+
+<a href="aset/surat/formulir.docx" download>
+Download
+</a>
+
+</div>
+
+<div class="unduhan-card">
+
+<i class="fa-solid fa-file-lines"></i>
+
+<h3>Data Administrasi</h3>
+
+<p>Download dokumen administrasi desa.</p>
+
+<a href="aset/surat/data.pdf" download>
+Download
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DATA -->
+<section id="data" class="section">
+
+<h2>Data Desa</h2>
+
+<div class="data-container">
+
+<div class="data-box">
+<h3>Jumlah Penduduk</h3>
+<p>5.200 Jiwa</p>
+</div>
+
+<div class="data-box">
+<h3>UMKM</h3>
+<p>120 Usaha</p>
+</div>
+
+<div class="data-box">
+<h3>Luas Wilayah</h3>
+<p>350 Ha</p>
+</div>
+
+</div>
+</section>
+
+<!-- POTENSI DESA -->
+<section id="potensi" class="section">
+
+<h2>Potensi Desa Somopuro</h2>
+
+<div class="potensi-container">
+
+<!-- PERTANIAN -->
+<div class="potensi-card">
+
+<img src="aset/gambar/pertanian.jpg" alt="Pertanian">
+
+<div class="potensi-text">
+<h3>Pertanian</h3>
+
+<p>
+Desa Somopuro memiliki lahan pertanian yang subur
+dengan hasil utama berupa padi, sayuran, dan palawija.
+</p>
+
+<button>Lihat Selengkapnya</button>
+</div>
+
+</div>
+
+<!-- UMKM -->
+<div class="potensi-card">
+
+<img src="aset/gambar/umkm.jpg" alt="UMKM">
+
+<div class="potensi-text">
+<h3>UMKM & Industri Tahu</h3>
+
+<p>
+UMKM dan industri tahu menjadi salah satu
+penggerak ekonomi masyarakat Desa Somopuro.
+</p>
+
+<button>Lihat Selengkapnya</button>
+</div>
+
+</div>
+
+<!-- GOTONG ROYONG -->
+<div class="potensi-card">
+
+<img src="aset/gambar/gotongroyong.jpg" alt="Gotong Royong">
+
+<div class="potensi-text">
+<h3>Gotong Royong</h3>
+
+<p>
+Masyarakat Desa Somopuro memiliki budaya
+gotong royong yang kuat dan harmonis.
+</p>
+
+<button>Lihat Selengkapnya</button>
+</div>
+
+</div>
+
+<!-- PERDAGANGAN -->
+<div class="potensi-card">
+
+<img src="aset/gambar/perdagangan.jpg" alt="Perdagangan">
+
+<div class="potensi-text">
+<h3>Perdagangan</h3>
+
+<p>
+Perdagangan lokal berkembang melalui pasar,
+toko, dan usaha mandiri masyarakat desa.
+</p>
+
+<button>Lihat Selengkapnya</button>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PETA -->
+<section id="peta" class="section">
+
+<h2>Peta Desa Somopuro Jogonalan Klaten</h2>
+
+<div class="map-container">
+
+<iframe
+src="https://maps.google.com/maps?q=Somopuro%20Jogonalan%20Klaten&t=&z=13&ie=UTF8&iwloc=&output=embed"
+allowfullscreen
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+
+<!-- DOKUMENTASI -->
+<section id="dokumentasi" class="section">
+
+<h2>Galeri Desa</h2>
+
+<div class="galeri">
+
+<div class="foto">
+<img src="aset/gambar/dokumentasi1.jpg" alt="Dokumentasi 1">
+<p>Kegiatan Gotong Royong Warga</p>
+</div>
+
+<div class="foto">
+<img src="aset/gambar/dokumentasi2.jpg" alt="Dokumentasi 2">
+<p>Pelatihan UMKM Desa</p>
+</div>
+
+<div class="foto">
+<img src="aset/gambar/dokumentasi3.jpg" alt="Dokumentasi 3">
+<p>Kegiatan Pertanian Desa</p>
+</div>
+
+<div class="foto">
+<img src="aset/gambar/dokumentasi4.jpg" alt="Dokumentasi 4">
+<p>Acara Masyarakat Desa</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>
+© 2026 Website Resmi Desa Somopuro Jogonalan Klaten
+</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

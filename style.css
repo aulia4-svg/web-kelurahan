@@ -1,0 +1,431 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* NAVBAR */
+nav{
+    background:linear-gradient(90deg,#0f766e,#14b8a6);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#ffe082;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    background:#14b8a6;
+    color:white;
+    padding:14px 28px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0f766e;
+    transform:scale(1.05);
+}
+
+/* FITUR */
+.fitur{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:50px;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+.box i{
+    font-size:50px;
+    color:#14b8a6;
+    margin-bottom:15px;
+}
+
+.box h3{
+    margin-bottom:10px;
+}
+
+.box p{
+    margin-bottom:20px;
+}
+
+.box button{
+    background:#14b8a6;
+    border:none;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.box button:hover{
+    background:#0f766e;
+}
+
+/* SECTION */
+.section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.section h2{
+    color:#0f766e;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+/* BERITA */
+.berita{
+    background:#ffffff;
+}
+
+.berita-card{
+    background:#f8fafc;
+    margin:20px auto;
+    max-width:700px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* DATA */
+.data-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.data-box{
+    background:white;
+    width:220px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.data-box h3{
+    color:#14b8a6;
+    margin-bottom:10px;
+}
+
+/* PETA */
+/* MAP */
+.map-container{
+    width:100%;
+    margin-top:20px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.map-container iframe{
+    width:100%;
+    height:450px;
+    border:none;
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* DOKUMENTASI */
+.galeri{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.foto{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.foto:hover{
+    transform:translateY(-10px);
+}
+
+.foto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.foto:hover img{
+    transform:scale(1.05);
+}
+
+.foto p{
+    padding:15px;
+    font-weight:bold;
+    color:#0f766e;
+}
+
+/* POTENSI DESA */
+.potensi-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.potensi-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.potensi-card:hover{
+    transform:translateY(-10px);
+}
+
+.potensi-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.potensi-card:hover img{
+    transform:scale(1.05);
+}
+
+.potensi-text{
+    padding:25px;
+    text-align:left;
+}
+
+.potensi-text h3{
+    color:#0f766e;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.potensi-text p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.potensi-text button{
+    background:#14b8a6;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.potensi-text button:hover{
+    background:#0f766e;
+}
+
+/* BERITA LINK */
+.berita-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.berita-link{
+    text-decoration:none;
+    color:#333;
+}
+
+.berita-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.berita-card:hover{
+    transform:translateY(-10px);
+}
+
+.berita-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.berita-card h3{
+    padding:20px 20px 10px;
+    color:#0f766e;
+}
+
+.berita-card p{
+    padding:0 20px 20px;
+    line-height:1.6;
+}
+
+.berita-card span{
+    display:block;
+    padding:0 20px 20px;
+    color:#14b8a6;
+    font-weight:bold;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a i{
+    margin-right:6px;
+}
+
+.menu a:hover{
+    color:#ffe082;
+}
+
+/* UNDUHAN */
+.unduhan-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.unduhan-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.unduhan-card:hover{
+    transform:translateY(-10px);
+}
+
+.unduhan-card i{
+    font-size:50px;
+    color:#14b8a6;
+    margin-bottom:15px;
+}
+
+.unduhan-card h3{
+    margin-bottom:10px;
+    color:#0f766e;
+}
+
+.unduhan-card p{
+    margin-bottom:20px;
+}
+
+.unduhan-card a{
+    display:inline-block;
+    background:#14b8a6;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:30px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.unduhan-card a:hover{
+    background:#0f766e;
+}
+
